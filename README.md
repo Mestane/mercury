@@ -3,10 +3,12 @@
 An enterprise-oriented commerce, order, payment, and fulfillment
 platform built with Java and Spring Boot.
 
+[![CI](https://github.com/Mestane/mercury/actions/workflows/ci.yaml/badge.svg?branch=main&event=push)](https://github.com/Mestane/mercury/actions/workflows/ci.yaml)
 ![Java](https://img.shields.io/badge/Java-21-orange)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.2.0-6DB33F)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-19-4169E1)
 ![Maven](https://img.shields.io/badge/Maven-Build-C71A36)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 ![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
 
 ## Overview
@@ -312,3 +314,6 @@ and database connectivity have been established.
 
 Business capabilities and production-oriented infrastructure
 will be introduced incrementally throughout the project lifecycle.
+## License
+
+Mercury is licensed under the [Apache License 2.0](LICENSE).
